@@ -8,17 +8,17 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #074bb1;
+    background-color: #041147;
     min-height: 90px;
     font-size: large;
 }
 
 .cabeçario p {
-    color: #000000;
+    color: #ffffff;
 }
 
 .cabeçario a {
-color: #000000;
+color: #ffffff;
 }
 
 body {
