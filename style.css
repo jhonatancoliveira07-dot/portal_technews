@@ -23,6 +23,8 @@ color: #ffffff;
 
 body {
    background-image: linear-gradient(rgb(25, 36, 133),rgb(34, 28, 121),rgb(7, 26, 112));
+    background-repeat: no-repeat;
+    min-height: 100vh;
 }
 
 
